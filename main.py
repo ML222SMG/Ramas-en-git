@@ -4,7 +4,7 @@ import time
 numero = random.randint(1,10)
 intentos = 3
 puntos = 0
-
+#bucle principal
 while True:
     time.sleep = 3
     print(numero)
